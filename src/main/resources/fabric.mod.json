@@ -1,24 +1,18 @@
+
 {
   "schemaVersion": 1,
-  "id": "fastchunk",
+  "id": "fastchunk_singularity",
   "version": "${version}",
-  "name": "FastChunk",
-  "description": "Speeds up chunk rendering via threaded building, culling, and smart update batching. Optimized for low-end and mobile devices.",
-  "authors": ["ArgonClient"],
-  "license": "MIT",
+  "name": "FastChunk Singularity Engine",
+  "description": "GPU driven chunk streaming engine",
+  "authors": ["Hyperion Engine"],
   "environment": "client",
   "entrypoints": {
-    "client": [
-      "dev.fastchunk.FastChunkMod"
-    ]
+    "client": ["fastchunk.FastChunkSingularity"]
   },
-  "mixins": [
-    "fastchunk.mixins.json"
-  ],
   "depends": {
-    "fabricloader": ">=0.15.11",
-    "minecraft": "~1.21",
-    "java": ">=21",
+    "fabricloader": ">=0.15",
+    "minecraft": "1.21",
     "fabric-api": "*"
   }
 }
